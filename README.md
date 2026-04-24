@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Typing Combat
 
 Typing Combat is a dynamic game where your typing speed becomes a weapon against monsters. The more accurately you type words, the more damage you deal to enemies. Mistakes reduce damage, while combos multiply it. You have limited time to type each word, or the enemy will attack.
@@ -62,3 +63,7 @@ After the game ends, the following statistics are displayed:
 - **Total mistakes** (total number of mistakes)
 - **Damage dealt** (total damage dealt)
 - **Enemies defeated** (number of enemies defeated)
+=======
+# Typing-Combat
+Dynamic game where your typing speed becomes a weapon against monsters.
+>>>>>>> a37c5a96e3bda7bd365c2388b99cec68d342d907
