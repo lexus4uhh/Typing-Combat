@@ -1,0 +1,25 @@
+{
+  "short": [
+    "cat", "dog", "run", "fire", "ice", "wind", "code", "type", "fast",
+    "win", "game", "jump", "fly", "fight", "slay", "zap", "hit", "kick",
+    "bolt", "dash", "edge", "blow", "brave", "epic", "fury", "glow",
+    "hero", "iron", "king", "leaf", "moon", "nova", "rage", "soul",
+    "star", "thaw", "void", "zeal"
+  ],
+  "medium": [
+    "python", "battle", "sword", "shield", "dragon", "magic", "castle",
+    "typing", "player", "wizard", "attack", "defend", "hunter", "demon",
+    "phoenix", "thunder", "frozen", "shadow", "quiver", "potion",
+    "kingdom", "valiant", "arcane", "arrow", "knight", "spirit",
+    "crystal", "mystic", "golem", "quest", "victory", "warrior",
+    "crusade", "hammer", "serpent"
+  ],
+  "long": [
+    "programming", "adventure", "keyboard", "champion", "legendary",
+    "mysterious", "developer", "algorithm", "typewriter", "excalibur",
+    "apocalypse", "tournament", "bloodstorm", "enchantment",
+    "catastrophe", "inquisitor", "necromancer", "thunderclap",
+    "fortification", "juggernaut", "vanquisher", "indomitable",
+    "invincible", "reclamation", "lightbringer"
+  ]
+}
