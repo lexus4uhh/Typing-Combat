@@ -62,7 +62,3 @@ After the game ends, the following statistics are displayed:
 - **Total mistakes** (total number of mistakes)
 - **Damage dealt** (total damage dealt)
 - **Enemies defeated** (number of enemies defeated)
-=======
-# Typing-Combat
-Dynamic game where your typing speed becomes a weapon against monsters.
->>>>>>> a37c5a96e3bda7bd365c2388b99cec68d342d907
